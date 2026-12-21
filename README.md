@@ -79,4 +79,4 @@ python -X utf8 .\scripts\validate.py
 
 ## 许可与素材
 
-[MIT License](LICENSE)。素材范围与许可说明见 [NOTICE.md](NOTICE.md)。本项目独立开发，不声称获得任何品牌的官方背书。
+[MITNC-1.0](LICENSE)。素材范围与许可说明见 [NOTICE.md](NOTICE.md)。本项目独立开发，不声称获得任何品牌的官方背书。

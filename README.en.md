@@ -79,4 +79,4 @@ The script checks file structure, UTF-8, local links, and diagram structure; it 
 
 ## License and assets
 
-[MIT License](LICENSE). See [NOTICE.md](NOTICE.md) for asset notes. This is an independent project with no claimed official brand affiliation.
+[MITNC-1.0](LICENSE). See [NOTICE.md](NOTICE.md) for asset notes. This is an independent project with no claimed official brand affiliation.

@@ -1,6 +1,6 @@
 # 内容与素材说明 / Content and assets
 
-本仓库的 Skill 说明、实现示例、CSS 与自绘 SVG 示意图按 [MIT License](LICENSE) 提供；`docs/preview.png` 由随附 SVG 渲染。
+本仓库的 Skill 说明、实现示例、CSS 与自绘 SVG 示意图按 [MITNC-1.0](LICENSE) 提供；`docs/preview.png` 由随附 SVG 渲染。
 
 `references/reference-measurements.md` 记录用户提供的 19 张学习截图中可读的数值与样式名称，并用独立文字说明其含义；这些是教程标注，未经原始设计文件或品牌官方规范验证。原始截图未随包提供；本仓库的许可不为原教程或字体等第三方内容授予权利。
 
@@ -10,7 +10,7 @@
 
 如果在使用本 Skill 时引入第三方图片、字体、品牌素材或生成服务，相关权利和服务条款需要独立核对；本仓库的许可不为这些外部内容授予权利。
 
-The skill instructions, implementation examples, CSS and original SVG diagram are provided under the [MIT License](LICENSE). `docs/preview.png` is rendered from the included SVG.
+The skill instructions, implementation examples, CSS and original SVG diagram are provided under the [MITNC-1.0](LICENSE). `docs/preview.png` is rendered from the included SVG.
 
 `references/reference-measurements.md` records readable numeric annotations and style names from 19 user-provided study screenshots, with independently written explanations. These tutorial annotations have not been verified against original design files or official brand specifications. The source screenshots are not distributed; this license does not grant rights to the source tutorials or third-party fonts.
 
